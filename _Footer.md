@@ -43,7 +43,8 @@ My leadership style (**Analyst & Architect**):
 
 What technical niche would you like to fill?  
 (2-5 bullets)
-* Personally, I don't really like dealing w/ client/server communication.
+* I don't really like dealing w/ client/server communication.
+* Game mechanic design.
 * I much prefer determining behavior for NPCs and capabilities for player avatars.
 * I would also like to do some management of documentation. We should probably establish some conventions.
 
