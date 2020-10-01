@@ -6,6 +6,7 @@
 // use Slack to coordinate
 
 **Eitan Vilker**
+
 My leadership style (**bold** one): 
 Analyst & Architect  /  **Driver**  /  Spontaneous Motivator  /  Relationship Master
 
@@ -22,6 +23,7 @@ What personal niche would you like to fill?
 
 
 **Joe Zhang**
+
 My leadership style (**bold** one): 
 Analyst & Architect  /  Driver  /  Spontaneous Motivator  /  **Relationship Master**
 
@@ -39,6 +41,7 @@ What personal niche would you like to fill?
 
 
 **Willem Klein Wassink**
+
 My leadership style (**Analyst & Architect**): 
 
 What technical niche would you like to fill?  
