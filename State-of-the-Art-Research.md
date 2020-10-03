@@ -1,4 +1,3 @@
-# State Of The Art Research
 ## Pandemic Preparedness
 
 # Eitan Vilker
