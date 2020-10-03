@@ -22,21 +22,21 @@ Among Us occupies the social niche that we are trying to fill. Much of our reaso
 [Plague Inc.](https://www.ndemiccreations.com/en/22-plague-inc)
 submitter: Eitan Vilker
 
-![](https://i.imgur.com/zMSZ1q7.jpg =250x)
+![](https://i.imgur.com/zMSZ1q7.jpg)
 This is a game where the player wants to infect as much of the world with a plague as possible. Its goal is quite the opposite of what we'd like to achieve, but the game's mechanics and ideas are still extremely pertinant.
 
 ### Red Cross COVID Safety Tips | [background]  
 [Red Cross](https://www.redcross.org/about-us/news-and-events/news/2020/coronavirus-safety-and-readiness-tips-for-you.html)
 submitter: Eitan Vilker
 
-![](https://i.imgur.com/L4yvALn.png =300x)
+![](https://i.imgur.com/L4yvALn.png)
 This site gives significant information and instructions on how to be safe. This is relevant to us because we need to figure out what the players should be doing to affect their COVID risk chances.
 
 ### Fall Guys | [competitive|market]  
 [Fall Guys](https://fallguys.com/)
 submitter: Eitan Vilker
 
-![](https://i.imgur.com/7WHrhJn.jpg =250x)
+![](https://i.imgur.com/7WHrhJn.jpg)
 Despite having extremely different themes, Fall Guys fits the social niche that we are trying to fill. It rose to significant popularity, presumably in large part due to its in-game multiplayer experience. Aesthetically and mechanically, Fall Guys has a lot of ideas we can learn from.
 
 # Joe Zhang
