@@ -6,7 +6,7 @@
 [Pandemic](https://www.zmangames.com/en/products/pandemic/)
 submitter: Eitan Vilker
 
-![](https://i.imgur.com/Pf9JNfa.png =200x)
+![](https://i.imgur.com/Pf9JNfa.png = 200x)
 
 Pandemic is a game built around trying to limit and eradicate the spread of multiple diseases on a global scale. Its use of roles for individual players to assist in treating the illness gives us some inspiration for how we can differentiate individual players and give them tasks. This game is competitive and requires us to make it clear how our game is distinct from it, which we hope to do by having our game be more about what individuals can do to help those around them.
 
