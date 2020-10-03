@@ -89,7 +89,7 @@ This page has information on the demographics of the players of online games as 
 [Product page](https://tiltfactor.org/game/buffalo/)
 submitter: Willem Klein Wassink
 
-![](https://tiltfactor.org/wp-content/uploads/2014/12/20140128_buffalo_productpics_005_edited_4web.jpg =250x)
+![](https://tiltfactor.org/wp-content/uploads/2014/12/20140128_buffalo_productpics_005_edited_4web.jpg)
 Buffalo is a word association game attempts to get people to reexamine their biases. Though our game doesn't focus on biases, it is also an attempt to educate people through gameplay. The game design principles used here may be useful to us in our creation of this game.
 
 ### Occupational Safety and Health Administration | [background]  
@@ -102,12 +102,12 @@ This site contains guidance for workers and employers on how to work safely duri
 [Product page](https://www.animal-crossing.com/new-horizons/)
 submitter: Willem Klein Wassink
 
-![](https://specials-images.forbesimg.com/imageserve/5f748e3427e8727ae1eec52f/960x0.jpg?fit=scale =250x)
+![](https://specials-images.forbesimg.com/imageserve/5f748e3427e8727ae1eec52f/960x0.jpg?fit=scale)
 This game is almost entirely tasks, and it's somehow self-motivating for people. It also has the social element of being able to visit other people's islands. Possible confound in the fact that you are developing the island over time.
 
 ### Stardew Valley | [competitive]  
 [Product page](https://www.stardewvalley.net/)
 submitter: Willem Klein Wassink
 
-![](https://www.stardewvalley.net/wp-content/uploads/2018/12/1_1screenshot15.png =250x)
+![](https://www.stardewvalley.net/wp-content/uploads/2018/12/1_1screenshot15.png)
 Similar to the above. Perhaps we could encourage some sort of investment into the area in which players play? This may not gel well with the multiplayer elements, but perhaps we can come up with a creative solution.
