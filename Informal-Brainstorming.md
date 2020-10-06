@@ -12,6 +12,12 @@
 
 ### Cooperation 
 
+### Multiplayer
+
+### NPC Behavior
+
+### Player Roles
+
 ### Social Experience
 > * For the social experience, it is important that players have both motivation and opportunity to communicate. We should come up with something like Among Us's meeting system that fills this niche.
 
