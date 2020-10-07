@@ -22,7 +22,7 @@
 
 ## Success Metrics
 *What are your ultimate success metrics? This could be changing one person's life for the better, or getting 1k downloads, or some performance threshold.* 
-*Most important is how many people download the game. Another metric is if surveys find that people act more responsibly after having played the game. Finally, in-app purchases are a good way of assessing how much of the audience is heavily engaged.
+Most important is how many people download the game. Another metric is if surveys find that people act more responsibly after having played the game. Finally, in-app purchases are a good way of assessing how much of the audience is heavily engaged.
 
 ## Minimum Viable Product (MVP)
 *Briefly describe your MVP features. Don't get bogged down in details, this should be a very terse list. What is the critical thing your product needs to do to be special? Build this from your User Personas.*
