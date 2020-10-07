@@ -10,10 +10,12 @@
 *As it stands, the creators (ourselves) and the users. Were we to begin marketing this project, the advertisers would be stakeholders as well.*
 
 ## Proposed Solution
-*Briefly describe your proposed solution.  How does it work and what does it do?*
+*This game is intended to be both a social experience and an illustration of why people should respect the COVID regulations.*
 
 ## Prior Work
-*Briefly recap any particularly relevant sources from your state of the art research.*
+* *[Among Us](https://store.steampowered.com/app/945360/Among_Us/)*
+* *[How to Protect Yourself & Others](https://www.cdc.gov/coronavirus/2019-ncov/prevent-getting-sick/prevention.html)*
+* *[OSHA pandemic guidance](https://www.osha.gov/SLTC/covid-19/)*
 
 ## Impact
 *Explain how a solution to this problem meets a real-world need. Does it have a broad potential impact?*
