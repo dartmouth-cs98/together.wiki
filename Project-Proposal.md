@@ -18,7 +18,7 @@
 * *[OSHA pandemic guidance](https://www.osha.gov/SLTC/covid-19/)*
 
 ## Impact
-*Explain how a solution to this problem meets a real-world need. Does it have a broad potential impact?*
+*The game will be a cooperative online multiplayer experience. As a consequence, it's almost impossible to avoid it fulfilling the social interaction need. How it's going to address the lack of adherence to pandemic guidelines is somewhat trickier. The intention is that the mechanics will illustrate how adhering to the guidelines slows disease spread, but doing that is a significant game design challenge. We'll be sure to take care to make the message come across without being preachy.*
 
 ## Success Metrics
 *What are your ultimate success metrics? This could be changing one person's life for the better, or getting 1k downloads, or some performance threshold.* 
