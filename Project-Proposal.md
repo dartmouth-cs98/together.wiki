@@ -1,13 +1,13 @@
 # ProjectName Proposal
 ### Team Members | CS98 20F
 
-![insert a team photo here](http://url/to/team/photo.jpg)
+![Selfie](https://i.imgur.com/AOdYOuv.png)
 
 ## Problem Statement
-*What is the problem you are aiming to solve? This is not the solution, that goes later.*
+*We are attempting to solve two problems. First, many people are not respecting COVID regulations. Second, people aren't able to get enough social interaction to satisfy them.*
 
 ## Stakeholders
-*Briefly summarize who are all the stakeholders? These could be users, partners, admins, founders, etc.*
+*As it stands, the creators (ourselves) and the users. Were we to begin marketing this project, the advertisers would be stakeholders as well.*
 
 ## Proposed Solution
 *Briefly describe your proposed solution.  How does it work and what does it do?*
