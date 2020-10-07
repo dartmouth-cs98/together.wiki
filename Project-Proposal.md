@@ -34,4 +34,8 @@ MVP Features
 *Explain how you plan to test/validate your product. Propose a term 1 and a term 2 validation idea. This can be different things depending on your project: user testing, or usage analytics, or performance characteristics. It can be done via surveys or in product analytics, or other performance measurements.*
 
 ## Implementation Challenges
-*What development challenges have you thought about so far?  Identify any risks and briefly discuss possible workarounds / alternatives.*
+* Actual game parameters. How do you win/lose?
+* Implementation of multiplayer.
+* Specifics of disease spread. Distance, contact tracing, countermeasures.
+* Balancing cooperation with competition.
+* Balancing fun with education.
