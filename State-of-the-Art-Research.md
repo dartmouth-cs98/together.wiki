@@ -58,7 +58,7 @@ While the cdc page tells us how to behave during the pandemic, this article tell
 [Article](https://www.weforum.org/agenda/2020/05/coronavirus-computer-game-teaches-children-social-distancing/)
 submitter: Joe Zhang
 
-![](https://i.imgur.com/EMNsScW.jpeg =250x)
+![](https://i.imgur.com/EMNsScW.jpeg)
 
 This is a new computer game that has been released to teach children about the importance of social distancing. This game is aimed towards children. "It's a fun way of getting quite a scary message across." The concept of this game is exactly what we are trying to do, except we are trying to encourage people of all ages to behave properly during a pandemic.
 
@@ -72,7 +72,7 @@ This article describes the demographic of people that play video games. It expla
 [Article](https://www.latimes.com/business/story/2020-06-16/column-coronavirus-video-games)
 submitter: Joe Zhang
 
-![](https://i.imgur.com/ZeMcDRH.jpeg =250x)
+![](https://i.imgur.com/ZeMcDRH.jpeg)
 This Article, like many others tell us that more people are playing games now than ever. This will widen our audiance and we will be able to reach more people with our game. To quote, "Video games have brought comfort and connection to millions during this challenging time". From young children to older adults, more and more people are exploring games.
 
 
