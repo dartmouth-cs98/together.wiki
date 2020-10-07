@@ -32,6 +32,7 @@ MVP Features
 
 ## Validation 
 *Explain how you plan to test/validate your product. Propose a term 1 and a term 2 validation idea. This can be different things depending on your project: user testing, or usage analytics, or performance characteristics. It can be done via surveys or in product analytics, or other performance measurements.*
+
 Term 1: Complete proof of concept for all main features. The three group members can get online, move avatars, do some interactions.
 
 Term 2: Completion of almost all (if not all) features. We should be able to invite people outside the group of devs to join the game without sending them the full project.
