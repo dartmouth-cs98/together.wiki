@@ -25,3 +25,6 @@
 * Unity - Eitan
 * Godot - Joe
 * Gamemaker - Willem
+
+### Random Ideas
+> *Want to maximize mental health in addition to maximizing COVID safety; important to make people aware that following the rules is good but don't restrict yourself beyond what science says keeps you safe.
