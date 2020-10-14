@@ -1,4 +1,3 @@
-# Data Models
 ```
 game_manager: {
     int task_progress,
