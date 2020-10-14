@@ -1,1 +1,1 @@
-https://www.figma.com/file/IkDFzbZ39H5CUVNvsUnIwt/Mockups
+https://www.figma.com/files/project/16718375/Pandemic-Game-Mockup
