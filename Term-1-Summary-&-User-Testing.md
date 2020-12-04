@@ -41,7 +41,8 @@ ___
 # Notes from Presentation
 
 ## Will's Shift
-
+* Mac builds have failed on multiple other people's machines, despite working on Will's Mac.
+     * Mac also has the problem of the sprite not animating properly when walking to the left
 
 ## Eitan's Shift
 
