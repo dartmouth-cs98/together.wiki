@@ -35,3 +35,16 @@
 *if there are problems, think of some ways to resolve them, go back to your team contract from last term to see what you said you would do for resolution*
 * State sprint goals more clearly and record them in an accessible place.
 * Make ZenHub review/updates a part of our meeting procedure to ensure we're in complicance with expectations.
+
+___
+
+# Notes
+
+## Will's Shift
+
+
+## Eitan's Shift
+
+
+## Joe's Shift
+
