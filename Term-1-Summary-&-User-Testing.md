@@ -51,4 +51,8 @@ ___
 
 
 ## Joe's Shift
+
+
+## Tim's Advice
 * Could run the server on a linux box.
+* DISEASE MECHANIC.
