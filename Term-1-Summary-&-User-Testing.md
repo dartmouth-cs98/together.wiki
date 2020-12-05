@@ -18,6 +18,7 @@
 *Leave notes to yourself for next term - what should your next steps be?*
 * NPCs & Disease mechanic are high priority.
 * Could run the server on a linux box
+* Multiple people suggested having an antagonist, like a plague-inc style disease controller. Sounds like a great game mechanic, but it may clash with our message.
 
 
 
