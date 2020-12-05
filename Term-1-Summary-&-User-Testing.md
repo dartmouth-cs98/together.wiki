@@ -13,14 +13,12 @@
 
 #### Analysis
 *Is there any analysis you can do of the testing - what percentage of users claimed X or Y.  If you had numerical answers was there any statistical significance to the answers?*
+* Multiple people suggested having an antagonist, like a plague-inc style disease controller. Sounds like a great game mechanic, but it may clash with our message.
 
 #### Notes To Future Us
 *Leave notes to yourself for next term - what should your next steps be?*
 * NPCs & Disease mechanic are high priority.
 * Could run the server on a linux box
-* Multiple people suggested having an antagonist, like a plague-inc style disease controller. Sounds like a great game mechanic, but it may clash with our message.
-
-
 
 ## TeamWork 
 *Reflect on how your team is working together*
