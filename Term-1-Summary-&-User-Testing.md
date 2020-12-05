@@ -2,18 +2,18 @@
 
 ## Summary
 *Summarize your user testing and any feedback you got during demos.* 
-* The art style looks super cute.
-* It would be nice to get information about which areas are safer, i.e. billboards outside buildings that say how many people are inside
 
 #### Observations 
 *Record your observations and any insights/conclusions you may have about them. Identify top patterns and write them up. Record the number of email signups you got.*
 * Users seemed to find it difficult to run both the client and the server or just to download them in the first place
 * Mac builds have failed on multiple other people's machines, despite working on Will's Mac.
  * Mac also has the problem of the sprite not animating properly when walking to the left
+* It would be nice to get information about which areas are safer, i.e. billboards outside buildings that say how many people are inside
 
 #### Analysis
 *Is there any analysis you can do of the testing - what percentage of users claimed X or Y.  If you had numerical answers was there any statistical significance to the answers?*
 * Multiple people suggested having an antagonist, like a plague-inc style disease controller. Sounds like a great game mechanic, but it may clash with our message.
+* Users thought the art style looked super cute
 
 #### Notes To Future Us
 *Leave notes to yourself for next term - what should your next steps be?*
