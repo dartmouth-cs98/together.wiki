@@ -2,9 +2,12 @@
 
 ## Summary
 *Summarize your user testing and any feedback you got during demos.* 
+* The art style looks super cute.
+* It would be nice to get information about which areas are safer, i.e. billboards outside buildings that say how many people are inside
 
 #### Observations 
 *Record your observations and any insights/conclusions you may have about them. Identify top patterns and write them up. Record the number of email signups you got.*
+* Users seemed to find it difficult to run both the client and the server or just to download them in the first place
 
 #### Analysis
 *Is there any analysis you can do of the testing - what percentage of users claimed X or Y.  If you had numerical answers was there any statistical significance to the answers?*
