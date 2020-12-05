@@ -8,13 +8,16 @@
 #### Observations 
 *Record your observations and any insights/conclusions you may have about them. Identify top patterns and write them up. Record the number of email signups you got.*
 * Users seemed to find it difficult to run both the client and the server or just to download them in the first place
+* Mac builds have failed on multiple other people's machines, despite working on Will's Mac.
+ * Mac also has the problem of the sprite not animating properly when walking to the left
 
 #### Analysis
 *Is there any analysis you can do of the testing - what percentage of users claimed X or Y.  If you had numerical answers was there any statistical significance to the answers?*
 
 #### Notes To Future Us
 *Leave notes to yourself for next term - what should your next steps be?*
-
+* NPCs & Disease mechanic are high priority.
+* Could run the server on a linux box
 
 
 
@@ -38,21 +41,3 @@
 *if there are problems, think of some ways to resolve them, go back to your team contract from last term to see what you said you would do for resolution*
 * State sprint goals more clearly and record them in an accessible place.
 * Make ZenHub review/updates a part of our meeting procedure to ensure we're in complicance with expectations.
-
-___
-
-# Notes from Presentation
-
-## Will's Shift
-* Mac builds have failed on multiple other people's machines, despite working on Will's Mac.
-     * Mac also has the problem of the sprite not animating properly when walking to the left
-
-## Eitan's Shift
-
-
-## Joe's Shift
-
-
-## Tim's Advice
-* Could run the server on a linux box.
-* DISEASE MECHANIC.
