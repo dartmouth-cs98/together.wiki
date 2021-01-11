@@ -1,0 +1,27 @@
+* Retrospective on Sprint 1: 
+    * members in attendance:
+        ![](https://imgur.com/a/sbCRQ7t?raw=true)
+        - [x] Eitan
+        - [x] Joe
+        - [x] Willem
+    * what worked well
+        * Maintained consistent momentum from the winterim
+        * Got a lot done that was related to prior work but resulted in new features
+        * Merges were successful
+    * what didn't
+        * We didn't have time to finish our design meeting/spec.
+    * self assessment on progress
+        * where are you in relation to progress towards finalfinal product? 
+          * We still have some big features to implement. NPCs, Disease, and online multiplayer are still yet to be implemented.
+          * That said, we have a lot of functionality in the game and it's looking more and more complete with each closed issue.
+          * We have the tools for creating all different sorts of tasks, we just need to populate the tasks
+        * lay out *each* of the following weeks till end of term with brief goals for each
+          * current week: Get NPC graph design defined. Create disease spreading mechanics. Get advanced inventory capabilities (dropping items)
+          * week 2: Have NPCs traverse according to the graph. Start creating delivery tasks for each role
+          * week 3: Make general structure for roles. Bug fixing/pathfinding tweaks. Finish all delivery tasks for each role.
+          * week 4: Implement specific roles and their tasks. NPC polish. Work on role specific tasks that are a bit more complicated (require a window to be opened)
+          * week 5: Multiplayer networking. Reorganize networking such that the server creates a game for each set of players (This will likely require menu work). Finish role specific tasks. Make final decisions about what final product will look like.
+          * week 6: Continue networking work from week 5. Work on multiplayer tasks
+          * week 7: Finish multiplayer tasks
+          * week 8: Implement events (stretch goal)
+          * week 9: Implementing all the quality of life changes we've been putting off that aren't necessary to functionality but will make the game smoother and prettier.
