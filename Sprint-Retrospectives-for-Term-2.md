@@ -1,6 +1,6 @@
 * Retrospective on Sprint 1: 
     * members in attendance:
-        ![](https://imgur.com/a/sbCRQ7t?raw=true)
+        ![](https://imgur.com/a/sbCRQ7t)
         - [x] Eitan
         - [x] Joe
         - [x] Willem
