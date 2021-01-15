@@ -1,4 +1,5 @@
-# Retrospective on Sprint 1: 
+# Retrospective on Sprint 1:
+
     * members in attendance:
         ![pic](https://i.imgur.com/SJMw1AS.png)
         - [x] Eitan
@@ -26,7 +27,10 @@
           * week 8: Implement events (stretch goal)
           * week 9: Implementing all the quality of life changes we've been putting off that aren't necessary to functionality but will make the game smoother and prettier.
 
+---
+
 # Retrospective on Sprint 2:
+
     * members in attendance:
         ![pic](https://i.imgur.com/RjUoJ5J.png)
         - [x] Eitan
