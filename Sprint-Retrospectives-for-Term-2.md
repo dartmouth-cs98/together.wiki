@@ -1,4 +1,4 @@
-* Retrospective on Sprint 1: 
+# Retrospective on Sprint 1: 
     * members in attendance:
         ![pic](https://i.imgur.com/SJMw1AS.png)
         - [x] Eitan
@@ -20,6 +20,31 @@
           * week 2: Have NPCs traverse according to the graph. Start creating delivery tasks for each role
           * week 3: Make general structure for roles. Bug fixing/pathfinding tweaks. Finish all delivery tasks for each role.
           * week 4: Implement specific roles and their tasks. NPC polish. Work on role specific tasks that are a bit more complicated (require a window to be opened)
+          * week 5: Multiplayer networking. Reorganize networking such that the server creates a game for each set of players (This will likely require menu work). Finish role specific tasks. Make final decisions about what final product will look like.
+          * week 6: Continue networking work from week 5. Work on multiplayer tasks
+          * week 7: Finish multiplayer tasks
+          * week 8: Implement events (stretch goal)
+          * week 9: Implementing all the quality of life changes we've been putting off that aren't necessary to functionality but will make the game smoother and prettier.
+
+# Retrospective on Sprint 2:
+    * members in attendance:
+        ![pic](https://i.imgur.com/RjUoJ5J.png)
+        - [x] Eitan
+        - [x] Joe
+        - [x] Willem
+    * what worked well **[TO FINISH]**
+        * we made progress 
+        * etc
+    * what didn't **[TO FINISH]**
+        * we didn't make much progress
+        * etc
+    * self assessment on progress **[TO FINISH]**
+        * where are you in relation to progress towards final final product? 
+          * give an estimate of how far towards your goals you are, do you think you're on track? 
+        * lay out *each* of the following weeks till end of term with brief goals for each
+          * current: Have NPCs traverse according to the graph. Bug resolution. Start creating delivery tasks for each role. Get advanced inventory capabilities (dropping items).
+          * week 3: Make general structure for roles. Bug fixing/pathfinding tweaks. Finish all delivery tasks for each role.
+          * week 4: Implement specific roles and their tasks. NPC polish. Opening menu. Work on role specific tasks that are a bit more complicated (require a window to be opened)
           * week 5: Multiplayer networking. Reorganize networking such that the server creates a game for each set of players (This will likely require menu work). Finish role specific tasks. Make final decisions about what final product will look like.
           * week 6: Continue networking work from week 5. Work on multiplayer tasks
           * week 7: Finish multiplayer tasks
