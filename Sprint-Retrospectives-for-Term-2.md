@@ -1,4 +1,4 @@
-# Retrospective on Sprint 1:
+* # Retrospective on Sprint 1:
 
     * members in attendance:
         ![pic](https://i.imgur.com/SJMw1AS.png)
@@ -29,7 +29,7 @@
 
 ---
 
-# Retrospective on Sprint 2:
+* # Retrospective on Sprint 2:
 
     * members in attendance:
         ![pic](https://i.imgur.com/RjUoJ5J.png)
