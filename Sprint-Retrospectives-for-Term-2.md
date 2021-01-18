@@ -30,25 +30,23 @@
 ---
 
 * # Retrospective on Sprint 2:
-
     * members in attendance:
         ![pic](https://i.imgur.com/RjUoJ5J.png)
         - [x] Eitan
         - [x] Joe
         - [x] Willem
-    * what worked well **[TO FINISH]**
-        * we made progress 
-        * etc
-    * what didn't **[TO FINISH]**
-        * we didn't make much progress
-        * etc
-    * self assessment on progress **[TO FINISH]**
+    * what worked well
+        * Two major features, Disease spread & NPCs are on their way to being implemented. This is a big step towards the finished product.
+    * what didn't
+        * Serious merge errors cost significant time; may be unavoidable with GameMaker
+    * self assessment on progress
         * where are you in relation to progress towards final final product? 
-          * give an estimate of how far towards your goals you are, do you think you're on track? 
+          * The big features we're working on have been coming along nicely. Disease & NPCs are both on or ahead of schedule. We needed to move another feature to another week, but that's fine.
+          * Tasks still need to be populated. This is kind of the big one when it comes to the game feeling like a game.
         * lay out *each* of the following weeks till end of term with brief goals for each
           * current: Have NPCs traverse according to the graph. Bug resolution. Start creating delivery tasks for each role. Get advanced inventory capabilities (dropping items).
-          * week 3: Make general structure for roles. Bug fixing/pathfinding tweaks. Finish all delivery tasks for each role.
-          * week 4: Implement specific roles and their tasks. NPC polish. Opening menu. Work on role specific tasks that are a bit more complicated (require a window to be opened)
+          * week 3: Make general structure for roles. Bug fixing/pathfinding tweaks. Main menu implementation. Finish all delivery tasks for each role.
+          * week 4: Implement specific roles and their tasks. NPC polish. Work on role specific tasks that are a bit more complicated (require a window to be opened)
           * week 5: Multiplayer networking. Reorganize networking such that the server creates a game for each set of players (This will likely require menu work). Finish role specific tasks. Make final decisions about what final product will look like.
           * week 6: Continue networking work from week 5. Work on multiplayer tasks
           * week 7: Finish multiplayer tasks
