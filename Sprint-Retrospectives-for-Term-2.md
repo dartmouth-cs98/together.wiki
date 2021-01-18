@@ -35,6 +35,13 @@
         - [x] Eitan
         - [x] Joe
         - [x] Willem
+    * Issues Assigned
+        * Willem
+            * [CLOSED] https://github.com/dartmouth-cs98/together/issues/90
+            * https://github.com/dartmouth-cs98/together/issues/91
+            * https://github.com/dartmouth-cs98/together/issues/105
+            * https://github.com/dartmouth-cs98/together/issues/106
+            * https://github.com/dartmouth-cs98/together/issues/92
     * what worked well
         * Two major features, Disease spread & NPCs are on their way to being implemented. This is a big step towards the finished product.
     * what didn't
