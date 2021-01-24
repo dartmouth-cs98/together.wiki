@@ -77,6 +77,7 @@
             * https://github.com/dartmouth-cs98/together/issues/91 (CLOSED)
             * https://github.com/dartmouth-cs98/together/issues/127 (CURRENT PRIORITY)
             * https://github.com/dartmouth-cs98/together/issues/128 (CURRENT PRIORITY)
+            * https://github.com/dartmouth-cs98/together/issues/133 (CURRENT PRIORITY)
             * https://github.com/dartmouth-cs98/together/issues/92 (LOW PRIORITY)
             * https://github.com/dartmouth-cs98/together/issues/58 (LOW PRIORITY)
             * https://github.com/dartmouth-cs98/together/issues/106 (LOW PRIORITY)
