@@ -80,6 +80,7 @@
             * https://github.com/dartmouth-cs98/together/issues/92 (LOW PRIORITY)
             * https://github.com/dartmouth-cs98/together/issues/58 (LOW PRIORITY)
             * https://github.com/dartmouth-cs98/together/issues/106 (LOW PRIORITY)
+            * https://github.com/dartmouth-cs98/together/issues/104 (LATER)
         * Eitan
             * https://github.com/dartmouth-cs98/together/issues/120 (CLOSED)
             * https://github.com/dartmouth-cs98/together/issues/123 (CLOSED)
