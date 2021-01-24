@@ -62,3 +62,50 @@
           * week 7: Finish multiplayer tasks
           * week 8: Implement events (stretch goal)
           * week 9: Implementing all the quality of life changes we've been putting off that aren't necessary to functionality but will make the game smoother and prettier.
+
+* Retrospective on Sprint 3: 
+    * members in attendance:
+        ![selfie proof of meeting](https://i.imgur.com/kEz4cMQ.png)
+        - [x] Willem
+        - [x] Eitan
+        - [x] Joe
+    * Assigned Issues
+        * Willem
+            * https://github.com/dartmouth-cs98/together/issues/105 (CLOSED)
+            * https://github.com/dartmouth-cs98/together/issues/91 (CLOSED)
+            * https://github.com/dartmouth-cs98/together/issues/127 (CURRENT PRIORITY)
+            * https://github.com/dartmouth-cs98/together/issues/128 (CURRENT PRIORITY)
+            * https://github.com/dartmouth-cs98/together/issues/92 (LOW PRIORITY)
+            * https://github.com/dartmouth-cs98/together/issues/58 (LOW PRIORITY)
+            * https://github.com/dartmouth-cs98/together/issues/106 (LOW PRIORITY)
+        * Eitan
+            * https://github.com/dartmouth-cs98/together/issues/120 (CLOSED)
+            * https://github.com/dartmouth-cs98/together/issues/123 (CLOSED)
+            * https://github.com/dartmouth-cs98/together/issues/121 (CLOSED)
+            * https://github.com/dartmouth-cs98/together/issues/122 (Current Priority)
+            * https://github.com/dartmouth-cs98/together/issues/126 (Low Priority)
+        * Joe
+            * https://github.com/dartmouth-cs98/together/issues/99
+            * https://github.com/dartmouth-cs98/together/issues/129
+            * https://github.com/dartmouth-cs98/together/issues/130
+            * https://github.com/dartmouth-cs98/together/issues/131
+
+
+    * what worked well
+        * We worked together on merges to ensure features didn't get stepped on.
+        * We met extra times to finish design work. This helped make sure people got unblocked.
+        * Main gameplay features are looking solid and have action plans- disease mechanics, NPCs, tasks
+    * what didn't
+        * We need more art assets fast
+        * We still don't have much as far as getting multiplayer networking, though hopefully this can be resolved in the week dedicated to it
+    * self assessment on progress
+        * where are you in relation to progress towards finalfinal product? 
+          * Our main task going forward will be (no pun intended) tasks. The NPCs and disease stuff are in a good spot such that we can let them be.
+        * lay out *each* of the following weeks till end of term with brief goals for each
+          * Current: Make general structure for roles. Bug fixing/pathfinding tweaks for NPCs. Finish all delivery tasks for each role.
+          * week 4: Implement specific roles and their tasks. Main menu implementation. Get NPCs functioning w/ disease. Work on role specific tasks that are a bit more complicated (require a window to be opened). Get advanced inventory capabilities working (dropping items).
+          * week 5: Multiplayer networking. Reorganize networking such that the server creates a game for each set of players (This will likely require menu work). Finish role specific tasks. Make final decisions about what final product will look like.
+          * week 6: Continue networking work from week 5. Work on multiplayer tasks
+          * week 7: Finish multiplayer tasks
+          * week 8: Implement events (stretch goal)
+          * week 9: Implementing all the quality of life changes we've been putting off that aren't necessary to functionality but will make the game smoother and prettier.
