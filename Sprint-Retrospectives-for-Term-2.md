@@ -63,7 +63,9 @@
           * week 8: Implement events (stretch goal)
           * week 9: Implementing all the quality of life changes we've been putting off that aren't necessary to functionality but will make the game smoother and prettier.
 
-* Retrospective on Sprint 3: 
+---
+
+* # Retrospective on Sprint 3: 
     * members in attendance:
         ![selfie proof of meeting](https://i.imgur.com/kEz4cMQ.png)
         - [x] Willem
