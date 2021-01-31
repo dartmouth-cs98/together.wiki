@@ -113,3 +113,42 @@
           * week 7: Finish multiplayer tasks
           * week 8: Implement events (stretch goal)
           * week 9: Implementing all the quality of life changes we've been putting off that aren't necessary to functionality but will make the game smoother and prettier.
+
+---
+
+* # Retrospective on Sprint 4: 
+    * members in attendance:
+        ![selfie proof of meeting](https://i.imgur.com/U0MZGWK.png)
+        - [x] Eitan
+        - [x] Will
+        - [x] Joe
+    * issues assigned
+        * Eitan
+            * Created structure for assigning tasks based upon one's role. Map of role names to arrays of tasks.
+            * Made it so interactable objects only accessible if you have the correct task. With the use of the aforementioned data structure, this became feasible. In fact, I was able to use this to solve another ongoing minor improvement I'd wanted, making it so objects don't light up if you've completed their task or don't have it.
+            * Created visual interface for viewing tasks. Still kind of rough, should revisit at some point to make look nicer, but functional.
+            * Had to push back specific task minigames to focus on prior issues. These include: farming simulator, mayor posting signs for maximum occupancies, and scientist forging inventions
+        * Will
+            * Began looking at how to implement multiplayer. Progress is slow, but I have avenues to explore.
+            * Main menu is now an actual menu. Further changes are needed to refine it & fully integrate it w/ the pause menu, but it is functional for now. The implementation of further settings refinement may have to wait until multiplayer's path is clearer.
+            * No progress made on the doctor yet.
+        * Joe
+            * Improved inventory system. Allows for dropping and usage of items.
+            * Working on implementation of delivery tasks for Farmer, Mail Carrier, Shopkeep
+    * what worked well
+        * Set up good structures to make developing future tasks and roles much easier.
+        * Good pace of work, features implemented on or ahead of schedule.
+    * what didn't
+        * Bugs I thought had been resolved came back after the merge with regard to the drawing minigame
+        * Had to pivot to working on mechanics related to tasks instead of focusing on the tasks as I'd planned
+        * Multiplayer proved more time-consuming than expected. This may require other issues to take a back seat.
+    * self assessment on progress
+        * where are you in relation to progress towards finalfinal product? 
+          * We're now entering what looks to be a more difficult stage of development. Our current progress has been good, but the coming weeks may be more challenging.
+        * lay out *each* of the following weeks till end of term with brief goals for each
+          * current: Implement specific roles and their tasks. Main menu implementation. Get NPCs functioning w/ disease. Work on role specific tasks that are a bit more complicated (require a window to be opened). Get advanced inventory capabilities working (dropping items).
+          * week 5: Multiplayer networking. Reorganize networking such that the server creates a game for each set of players (This will likely require menu work). Finish role specific tasks. Make final decisions about what final product will look like.
+          * week 6: Continue networking work from week 5. Work on multiplayer tasks
+          * week 7: Finish multiplayer tasks
+          * week 8: Implement events (stretch goal)
+          * week 9: Implementing all the quality of life changes we've been putting off that aren't necessary to functionality but will make the game smoother and prettier.
