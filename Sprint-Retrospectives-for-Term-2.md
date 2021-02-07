@@ -155,7 +155,7 @@
 
 ---
 
-* # Retrospective on Sprint #_: 
+* # Retrospective on Sprint 5: 
     * members in attendance:
         ![selfie proof of meeting](https://i.imgur.com/4vrK24O.png)
         - [x] Eitan
