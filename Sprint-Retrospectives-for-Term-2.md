@@ -152,3 +152,40 @@
           * week 7: Finish multiplayer tasks
           * week 8: Implement events (stretch goal)
           * week 9: Implementing all the quality of life changes we've been putting off that aren't necessary to functionality but will make the game smoother and prettier.
+
+---
+
+* # Retrospective on Sprint #_: 
+    * members in attendance:
+        ![selfie proof of meeting](https://i.imgur.com/4vrK24O.png)
+        - [x] Eitan
+        - [x] Willem
+        - [ ] Joe
+    * Issues assigned
+        * Eitan
+            * Incorporated NPCs into disease mechanics
+            * Made objects able to infect people and be infected
+            * Fixed freezing bug for drawing minigame by changing escape option to escape key
+            * Mostly completed mayor's update signs task
+            * Still working on various other roles' tasks, as well as tileset to sprite object conversion
+        * Willem
+            * Entire focus was getting multiplayer working. Through port forwardng & setting up a static IP address, I was able to get it working from my computer.
+            * I've taken a cursory look at Azure webservers. That will be our path forward, but we'll likely need some money.
+        * Joe
+            * 
+    * what worked well
+        * We're in a really good place as far as mechanics are concerned
+        * Path to multiplayer implementation is reasonably clear. Azure is going to be our server solution.
+    * what didn't
+        * We didn't create as many new tasks as we'd hoped.
+        * We've yet to actually implement Azure as a server-runner, and thus multiplayer is inconsistent.
+        
+    * self assessment on progress
+        * where are you in relation to progress towards finalfinal product? 
+          * We're on schedule as far as core game mechanics are concerned, a bit behind schedule with tasks/minigames, but nothing that can't be accounted for in the weeks 7-10 period, and uncertain but optimistic for multiplayer networking
+        * lay out *each* of the following weeks till end of term with brief goals for each
+          * current: Multiplayer networking. Reorganize networking such that the server creates a game for each set of players (This will likely require menu work). Implement specific roles and their tasks. Work on role specific tasks that are a bit more complicated (require a window to be opened). Finish role specific tasks. Make final decisions about what final product will look like.
+          * week 6: Continue networking work from week 5. Work on multiplayer tasks. Incorporate/develop new assets.
+          * week 7: Finish multiplayer tasks. Depth system.
+          * week 8: Implement events (stretch goal).
+          * week 9: Implementing all the quality of life changes we've been. putting off that aren't necessary to functionality but will make the game smoother and prettier.
