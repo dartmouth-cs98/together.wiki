@@ -172,7 +172,11 @@
             * Entire focus was getting multiplayer working. Through port forwardng & setting up a static IP address, I was able to get it working from my computer.
             * I've taken a cursory look at Azure webservers. That will be our path forward, but we'll likely need some money.
         * Joe
-            * 
+            * Added delivery task for Farmer, water plants
+            * Added delivery task for Farmer, pick apples from tree
+            * Added delivery task for Shopkeep, take apples to bag (restock shelves)
+            * Added delivery task for Mailman, take mail to mailboxes
+            * Added delivery task for Mailman, take packages to post office
     * what worked well
         * We're in a really good place as far as mechanics are concerned
         * Path to multiplayer implementation is reasonably clear. Azure is going to be our server solution.
