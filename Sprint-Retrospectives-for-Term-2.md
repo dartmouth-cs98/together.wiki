@@ -193,3 +193,34 @@
           * week 7: Finish multiplayer tasks. Depth system.
           * week 8: Implement events (stretch goal).
           * week 9: Implementing all the quality of life changes we've been. putting off that aren't necessary to functionality but will make the game smoother and prettier.
+
+---
+
+* # Retrospective on Sprint 6: 
+    * members in attendance:
+        ![selfie proof of meeting](https://i.imgur.com/H4vtBif.png)
+        - [x] Will
+        - [x] Eitan
+        - [x] Joe
+    * Individual issues/work
+        * Will
+            * The entire week has been focused on getting an Azure VM set up. 
+            * As it stands, the security features are not allowing traffic on the appropriate ports. I'm working on getting answers on how to address this from the Azure forums.
+        * Eitan
+            * 
+        * Joe
+            * Focusing on getting sprites for tasks
+            * Making a food system for players: farmer -> shopkeep -> other players
+    * what worked well
+        * We're in a good spot w/ implemented features as they comapre to our intended final product
+    * what didn't
+        * Though progress was made on getting the Azure VM set up, there's little to show for it in terms of actual results. This may come with time, though.
+        * Making tasks continues to be a struggle with sprite finding and with so many roles/possibilities.
+    * self assessment on progress
+        * where are you in relation to progress towards finalfinal product? 
+          * The actual game is in a good spot in terms of implemented features. Networking is a major roadblock, however, and needs to be implemented ASAP.
+        * lay out *each* of the following weeks till end of term with brief goals for each
+          * current: Implement specific roles and their tasks. Work on role specific tasks that are a bit more complicated (require a window to be opened). Finish role specific tasks. Continue networking work from week 5 (Multiplayer networking. Reorganize networking such that the server creates a game for each set of players (This will likely require menu work)). Work on multiplayer tasks. Incorporate/develop new assets.
+          * week 7: Finish multiplayer tasks. Depth system.
+          * week 8: Implement events (stretch goal).
+          * week 9: Implementing all the quality of life changes we've been. putting off that aren't necessary to functionality but will make the game smoother and prettier.
