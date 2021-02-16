@@ -207,12 +207,15 @@
             * The entire week has been focused on getting an Azure VM set up. 
             * As it stands, the security features are not allowing traffic on the appropriate ports. I'm working on getting answers on how to address this from the Azure forums.
         * Eitan
-            * 
+            * Had to redo the task visualization UI because it was lost for some reason
+            * Completed mayor's update maximum occupancy task
+            * Made headway on asset creation and selection
+            * Worked on making buildings into objects, but still struggling
         * Joe
             * Focusing on getting sprites for tasks
             * Making a food system for players: farmer -> shopkeep -> other players
     * what worked well
-        * We're in a good spot w/ implemented features as they comapre to our intended final product
+        * We're in a good spot w/ implemented features as they compare to our intended final product
     * what didn't
         * Though progress was made on getting the Azure VM set up, there's little to show for it in terms of actual results. This may come with time, though.
         * Making tasks continues to be a struggle with sprite finding and with so many roles/possibilities.
