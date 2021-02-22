@@ -227,3 +227,36 @@
           * week 7: Finish multiplayer tasks. Depth system.
           * week 8: Implement events (stretch goal).
           * week 9: Implementing all the quality of life changes we've been. putting off that aren't necessary to functionality but will make the game smoother and prettier.
+
+---
+
+* # Retrospective on Sprint 7: 
+    * members in attendance:
+        ![selfie proof of meeting](https://i.imgur.com/mGLO2YW.png)
+        - [x] Will
+        - [x] Eitan
+        - [x] Joe
+    * Individual issues/work
+        * Will
+            * Multiplayer works across networks.
+            * Removing server visuals when running it helped w/ connectivity and speed.
+        * Eitan
+            * Harvesting crops task
+            * Adding assets for environment and tasks
+            * Making skin tones
+        * Joe
+            * Making cooking task/food system
+            * Making washing hands 'task'/ability
+    * what worked well
+        * The tasks that we're making progress on look fun and interesting
+        * Multiplayer is actually multiplayer
+    * what didn't
+        * It's proven very time-intensive to get a single task done. 
+        * Multiplayer is also buggy as hell
+    * self assessment on progress
+        * where are you in relation to progress towards finalfinal product? 
+          * We have everything but the tasks looking excellent. We really just need to add more as quickly as we can
+        * lay out *each* of the following weeks till end of term with brief goals for each
+          * current: Implement specific roles and their tasks. Work on role specific tasks that are a bit more complicated (require a window to be opened). Finish role specific tasks. Work on multiplayer tasks. Incorporate/develop new assets. Multiplayer bug fixing.
+          * week 8: Depth system. Finish multiplayer tasks. Continue networking work from week 5 (Multiplayer networking. Reorganize networking such that the server creates a game for each set of players (This will likely require menu work)). 
+          * week 9: Implementing all the quality of life changes we've been putting off that aren't necessary to functionality but will make the game smoother and prettier.
