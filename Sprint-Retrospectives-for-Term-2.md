@@ -260,3 +260,37 @@
           * current: Implement specific roles and their tasks. Work on role specific tasks that are a bit more complicated (require a window to be opened). Finish role specific tasks. Work on multiplayer tasks. Incorporate/develop new assets. Multiplayer bug fixing.
           * week 8: Depth system. Finish multiplayer tasks. Continue networking work from week 5 (Multiplayer networking. Reorganize networking such that the server creates a game for each set of players (This will likely require menu work)). 
           * week 9: Implementing all the quality of life changes we've been putting off that aren't necessary to functionality but will make the game smoother and prettier.
+
+---
+
+* # Retrospective on Sprint 7: 
+    * members in attendance:
+        ![selfie proof of meeting](https://i.imgur.com/AcOPvym.png)
+        - [x] Will
+        - [x] Eitan
+        - [x] Joe
+    * Individual issues/work
+        * Will
+            * Improving network connectivity issues by creating a more powerful VM
+        * Eitan
+            * Completed harvesting task
+            * Continued adding assets for environment and tasks
+            * Patched merge bugs
+        * Joe
+            * Added cooking task and food system
+            * Making washing hands 'task'/ability
+            * Making basic tasks for remaining role except doctor for demo
+    * what worked well
+        * We have a good amount of tasks now, and the roles are starting to feel like they have an identity
+        * Some of the bugs (duplication & superspeed) seem to be specific to when Will runs the server on the VM.
+    * what didn't
+        * Making tasks still takes a ton of time and effort
+        * Merge bugs prevented as much progress from being made as could have been
+        * Multiplayer is still buggy as hell
+    * self assessment on progress
+        * where are you in relation to progress towards finalfinal product? 
+          * We have everything but the tasks looking excellent. We really just need to add more as quickly as we can
+        * lay out *each* of the following weeks till end of term with brief goals for each
+
+          * current:  Finish multiplayer tasks. mplement specific roles and their tasks. Work on role specific tasks that are a bit more complicated (require a window to be opened). Finish role specific tasks. Incorporate/develop new assets.
+          * week 9: Multiplayer bug fixing. Common task development. Add role-specific tasks as needed. Fully incorporate art assets we've been collecting.
