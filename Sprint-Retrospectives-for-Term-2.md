@@ -263,7 +263,7 @@
 
 ---
 
-* # Retrospective on Sprint 7: 
+* # Retrospective on Sprint 8: 
     * members in attendance:
         ![selfie proof of meeting](https://i.imgur.com/AcOPvym.png)
         - [x] Will
@@ -294,3 +294,5 @@
 
           * current:  Finish multiplayer tasks. mplement specific roles and their tasks. Work on role specific tasks that are a bit more complicated (require a window to be opened). Finish role specific tasks. Incorporate/develop new assets.
           * week 9: Multiplayer bug fixing. Common task development. Add role-specific tasks as needed. Fully incorporate art assets we've been collecting.
+
+---
