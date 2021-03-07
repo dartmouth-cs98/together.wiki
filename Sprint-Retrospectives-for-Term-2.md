@@ -296,3 +296,30 @@
           * week 9: Multiplayer bug fixing. Common task development. Add role-specific tasks as needed. Fully incorporate art assets we've been collecting.
 
 ---
+
+* # Retrospective on Sprint 9: 
+    * members in attendance:
+        ![selfie proof of meeting](https://i.imgur.com/VhzinF1.png)
+        - [x] Will
+        - [x] Eitan
+        - [ ] Joe
+    * Individual issues/work
+        * Will
+            * Progress on bugs has gone pretty smoothly. All the replicable bugs have been dealt with.
+            * Some issues were not replicable. Could not get the game to read from outside the buffer. Nobody else has experienced the strange movement or cloning bugs.
+        * Eitan
+            * Created farming assets
+            * Fixed merge errors with farming task
+            * Created healing assets
+            * Created hospital checkup task
+        * Joe
+    * what worked well
+        * We've been zeroing in on a pretty clear goal. All the key components are here, we're just cleaning up the rough edges.
+    * what didn't
+        * No progress on stretch goals like events that would make the product a more entertaining eventual experience
+        * Some bugs remain seemingly unsolved. Other fixes may have helped w/ them, but it's not certain.
+    * self assessment on progress
+        * where are you in relation to progress towards final product? 
+          * We're within a stone's throw of being done. We just need at a few final things and have the game flow work as expected.
+        * lay out *each* of the following weeks till end of term with brief goals for each
+          * current:  Finish multiplayer tasks. Implement specific roles and their tasks. Incorporate new assets. Common task development. Improve game flow.
