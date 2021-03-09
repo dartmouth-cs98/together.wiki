@@ -313,6 +313,8 @@
             * Created healing assets
             * Created hospital checkup task
         * Joe
+            * Finished washing hands task
+            * Finishing up tasks for Engineer and Scientist
     * what worked well
         * We've been zeroing in on a pretty clear goal. All the key components are here, we're just cleaning up the rough edges.
     * what didn't
