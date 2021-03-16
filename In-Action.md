@@ -1,9 +1,3 @@
-![](https://i.imgur.com/voRsfB4.gif)
+[Gif 1](https://i.imgur.com/B47vwMv.gif)
 
-![Walking](https://i.imgur.com/B47vwMv.gif)
-
-![Apples](https://i.imgur.com/voRsfB4.gif)
-
-![]()
-
-![]()
+[Gif 2](https://i.imgur.com/voRsfB4.gif)
